@@ -6,18 +6,20 @@
 
 打开下载页（国内 CDN）：
 
-**https://cdn.jsdmirror.com/gh/H-ioi/muyugu-play@v0.1.0/index.html**
+**https://cdn.jsdmirror.com/gh/H-ioi/muyugu-play@v0.2.0/index.html**
 
 或直接下安装包：
 
-**https://ghfast.top/https://github.com/H-ioi/muyugu-play/releases/download/v0.1.0/muyugu-setup-0.1.0.exe**
+**https://ghfast.top/https://github.com/H-ioi/muyugu-play/releases/download/v0.2.0/muyugu-setup-0.2.0.exe**
 
-备用镜像：https://gh-proxy.com/https://github.com/H-ioi/muyugu-play/releases/download/v0.1.0/muyugu-setup-0.1.0.exe
+备用镜像：https://gh-proxy.com/https://github.com/H-ioi/muyugu-play/releases/download/v0.2.0/muyugu-setup-0.2.0.exe
 
 ## 国际 / GitHub
 
 - 下载页：https://h-ioi.github.io/muyugu-play/
-- 安装包：https://github.com/H-ioi/muyugu-play/releases/download/v0.1.0/muyugu-setup-0.1.0.exe
+- 安装包：https://github.com/H-ioi/muyugu-play/releases/download/v0.2.0/muyugu-setup-0.2.0.exe
 
-文件：`muyugu-setup-0.1.0.exe`（约 127 MB）  
-SHA256：`0A9942C8413468016D87A2C0162B1765FF29A3C0A393A0C6B09749663E275074`
+文件：`muyugu-setup-0.2.0.exe`（约 123 MB）  
+SHA256：`AE5A5D0C461953666AF90B818D0B6A1DE0A3F2B679FC7383B489EE5866FD4F30`
+
+上一版 0.1.0 仍保留：https://github.com/H-ioi/muyugu-play/releases/download/v0.1.0/muyugu-setup-0.1.0.exe
